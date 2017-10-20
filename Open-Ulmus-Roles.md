@@ -16,6 +16,7 @@
 - Define resources and schedule for project implementation.
 - Define requirements and plan project lifecycle deployment.
 - Plan and schedule project deliverables, goals and milestones.
+- Identify and eliminate blockers for other roles within the group.
 
 #### Who 
 - Adviser / Mentor - Mark Milutinovic (@mmilutinovic1313)

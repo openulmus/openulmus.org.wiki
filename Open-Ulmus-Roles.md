@@ -20,7 +20,7 @@
 #### Who 
 - Adviser / Mentor - Mark Milutinovic (@mmilutinovic1313)
 - Apprentice / Intern - TBD
-- Budgeted time estimate – TBD
+- Budgeted time estimate – 10 hours / week
 
 ## Project Manager 
 #### Responsibilities

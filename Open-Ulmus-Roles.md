@@ -1,4 +1,4 @@
-# Technology
+# Roles
 
 ## Technology Manager/SysAdmin
 #### Responsibilities
@@ -60,6 +60,17 @@
 ## Content Expert 
 #### Responsibilities
 - Provides knowledge from whatever community is producing a course at that time
+
+#### Who 
+- Adviser / Mentor  - TBD
+- Apprentice / Intern - TBD
+- Budgeted time estimate – TBD
+
+## Social Media / Outreach & Branding 
+#### Responsibilities
+- Seeks sponsors for Open Collective project
+- In charge of fundraising for the umbrella collective
+- Manages social media account of Open Ulmus. 
 
 #### Who 
 - Adviser / Mentor  - TBD

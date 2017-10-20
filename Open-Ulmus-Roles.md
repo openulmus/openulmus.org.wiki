@@ -1,4 +1,4 @@
-## Technology
+# Technology
 
 ## Technology Manager/SysAdmin
 #### Responsibilities

@@ -1,6 +1,6 @@
 ## Technology
 
-### Technology Manager/SysAdmin
+## Technology Manager/SysAdmin
 #### Responsibilities
 - Setting up and managing ELMS on AWS.
 - Updates and Maintains AWS instances.
@@ -11,7 +11,7 @@
 - Apprentice / Intern  - TBD
 - Budgeted time estimate – TBD
 
-### Technical Project Manager
+## Technical Project Manager
 #### Responsibilities
 - Define resources and schedule for project implementation.
 - Define requirements and plan project lifecycle deployment.
@@ -22,7 +22,11 @@
 - Apprentice / Intern - TBD
 - Budgeted time estimate – TBD
 
-### Technical Lead / Site Architect
+## Project Manager 
+#### Responsibilities
+- Make it all happen...
+
+## Technical Lead / Site Architect
 #### Responsibilities
 - Establish the high-level development strategy through module selection and configuration.
 - Focus on sitewide concerns such as integration, scalability, performance, and security.
@@ -32,11 +36,30 @@
 - Apprentice / Intern - TBD
 - Budgeted time estimate – TBD
 
-### Site Builder
+## Site Builder / Developer
 #### Responsibilities
 - Configures Modules, Content Types, and Views.
 - Defines User Roles and Permissions.
 - In charge of Navigation, Menus, Taxonomy; Actions and Workflows.
+
+#### Who 
+- Adviser / Mentor  - TBD
+- Apprentice / Intern - TBD
+- Budgeted time estimate – TBD
+
+## Instructional designer
+#### Responsibilities
+- Ensures there are meaningful objectives
+- Ensures training plan builds knowledge in a logical way
+
+#### Who 
+- Adviser / Mentor  - TBD
+- Apprentice / Intern - TBD
+- Budgeted time estimate – TBD
+
+## Content Expert 
+#### Responsibilities
+- Provides knowledge from whatever community is producing a course at that time
 
 #### Who 
 - Adviser / Mentor  - TBD

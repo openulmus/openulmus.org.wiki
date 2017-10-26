@@ -6,7 +6,7 @@
 - Apprentice / Intern  - TBD
 - Budgeted time estimate – TBD
 
-## Project Manager 
+## Project Manager - Charles Leverington (@cleverington)
 #### Responsibilities
 - Make it all happen...
 

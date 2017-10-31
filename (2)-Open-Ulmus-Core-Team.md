@@ -13,33 +13,30 @@ Project funds - TBD % of each project and program will be allocated as overhead
 - Internal documentation and process docs
 - Plan and schedule project deliverables, goals and milestones.
 - Identify and eliminate blockers for other roles within the group.
-#### Who - 
-- Mark Milutinovic
-- Gus Austin
-- Charles Leverington
-- Daniel Pickering
+#### Who - Mark Milutinovic, Gus Austin, Charles Leverington, Daniel Pickering
 Budgeted time estimate – 40 hrs /month
 
-
-Product Team
+## Product Team
 Team responsible for developing and maintaining Open Ulmus platform
 
-Budget/Funding sources
-Direct funding via Individual donations and Corporate sponsorships
-Project funds - TBD % of each project will be allocated as overhead
-System Administrator
-Responsibilities
-Setting up and managing ELMS on AWS.
-Updates and Maintains AWS instances.
-Monitors for Security Updates.
-Who - David Fusco
-Budgeted time estimate -- 
-Technical Lead / Site Architect
-Responsibilities
-Establish the high-level development strategy through module selection and configuration.
-Focus on sitewide concerns such as integration, scalability, performance, and security.
-Who - Bryan Ollendyke
-Budgeted time estimate --
+- Budget/Funding sources
+- Direct funding via Individual donations and Corporate sponsorships
+- Project funds - TBD % of each project will be allocated as overhead
+
+### System Administrator
+#### Responsibilities
+- Setting up and managing ELMS on AWS.
+- Updates and Maintains AWS instances.
+- Monitors for Security Updates.
+#### Who - David Fusco
+- Budgeted time estimate -- 
+
+### Technical Lead / Site Architect
+#### Responsibilities
+- Establish the high-level development strategy through module selection and configuration.
+- Focus on sitewide concerns such as integration, scalability, performance, and security.
+#### Who - Bryan Ollendyke
+- Budgeted time estimate --
 
 Site Builder / Developer - TBD
 Responsibilities
